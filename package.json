@@ -1,0 +1,23 @@
+{
+  "name": "gitpal-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for GitPal - AI-powered git automation tools",
+  "type": "module",
+  "bin": {
+    "gitpal-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outfile dist/index.js --target node",
+    "dev": "bun run src/index.ts"
+  },
+  "keywords": ["mcp", "git", "gitpal", "claude", "opencode", "ai"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "@types/node": "latest"
+  }
+}
