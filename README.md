@@ -1,6 +1,6 @@
-# GitPal MCP
+# GitPal MCP — An MCP server for Git automation
 
-Connect [GitPal](https://github.com/bb82dabn/gitpal) to an MCP client so you can inspect a working tree, read commit history and run Git tasks from your assistant.
+Connect [GitPal](https://github.com/bb82dabn/gitpal) to a Model Context Protocol (MCP) client so you can inspect a working tree, read commit history and run Git tasks from your assistant.
 
 [Prerequisites](#prerequisites) · [Client setup](#quick-start) · [Tool reference](#available-tools)
 
