@@ -1,14 +1,14 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/bb82dabn/gitpal/master/assets/gitpal-logo-v2.png" width="120" alt="GitPal">
-</p>
-<h1 align="center">gitpal-mcp</h1>
-<p align="center">MCP server for GitPal — use AI-powered git automation from any MCP-compatible assistant.</p>
+# GitPal MCP
 
----
+Connect [GitPal](https://github.com/bb82dabn/gitpal) to an MCP client so you can inspect a working tree, read commit history and run Git tasks from your assistant.
 
-## What is this?
+[Prerequisites](#prerequisites) · [Client setup](#quick-start) · [Tool reference](#available-tools)
 
-An [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) server that exposes [GitPal](https://github.com/bb82dabn/gitpal) CLI commands as tools. This lets Claude Code, OpenCode, Claude Desktop, or any MCP client use GitPal directly.
+**Try this first** — After setup, open a test repository and ask your assistant:
+
+> Use only `gp_diff` to summarize my uncommitted changes. Leave all files and Git history untouched.
+
+Check the target directory before approving calls that commit, push, restore or clean files. If you omit the path, GitPal uses the current working directory.
 
 ## Prerequisites
 
